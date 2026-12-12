@@ -7,5 +7,5 @@ city: Omaha
 street: south 136th st
 housenumber: "10143"
 phone: ""
-opening_hours: mo-fri 24hr sat 00:00-12:00
+opening_hours: Mo-Fr 00:00-24:00; Sa 00:00-12:00
 website: https://powersystems.istate.com/location/omaha-ne/

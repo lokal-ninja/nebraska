@@ -1,6 +1,6 @@
 ---
 title: Albion
 url: /albion/
-latitude: 41.69
-longitude: -97.999
+latitude: 41.691
+longitude: -98
 ---
